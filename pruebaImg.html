@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Prueba de Imágenes</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 20px;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin-bottom: 20px;
+    }
+    .captura-imgset {
+      width: 400px;
+      height: 250px;
+      background-image: image-set(
+        url("https://picsum.photos/400/250?image=1") 1x,
+        url("https://picsum.photos/800/500?image=1") 2x
+      );
+      background-size: cover;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+
+
+  <img src="https://picsum.photos/300/200"
+       srcset="https://picsum.photos/300/200 1x,
+               https://picsum.photos/600/400 2x,
+               https://picsum.photos/900/600 3x"
+       alt="Imagen en distintas resoluciones">
+
+  <picture>
+    <source media="(min-width: 900px)" srcset="https://picsum.photos/900/400?random=1">
+    <source media="(min-width: 500px)" srcset="https://picsum.photos/600/350?random=1">
+    <img src="https://picsum.photos/350/200?random=1" alt="Imagen aleatoria responsive">
+  </picture>
+
+  <picture>
+    <source media="(min-width: 768px)" srcset="https://picsum.photos/seed/reddit-desktop/900/500">
+    <img src="https://picsum.photos/seed/reddit-mobile/400/600" alt="Captura de pantalla">
+  </picture>
+
+</body>
+</html>

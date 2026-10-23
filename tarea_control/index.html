@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Producto</title>
+</head>
+
+<body>
+    <header>
+        <div>Marca</div>
+
+        <nav>
+            <ul>
+                <li>Inicio</li>
+                <li>Catálogo</li>
+                <li>Ofertas</li>
+                <li>Contacto</li>
+            </ul>
+        </nav>
+
+        <form>
+            <input type="search" placeholder="Buscar">
+        </form>
+    </header>
+
+    <main>
+        <article>
+            <h1>Producto</h1>
+
+            <section>
+                <h2>Información General</h2>
+                <img src="https://i.postimg.cc/tT8Ngj59/ubp15.jpg" alt="Imagen del producto" width="200px"
+                    height="auto">
+            </section>
+            <section>
+
+                <form>
+                    <ul>
+                        <li>
+                            <label for="numero">Cantidad:</label>
+                            <input type="number" id="numero" name="Cantidad" min="1" max="5" />
+                        </li>
+                        <li>
+                            <label for="Color">Color:</label>
+                            <select name="colorSelect">
+                                <option value="GrisEspecial">Gris especial</option>
+                                <option value="Plata">Plata</option>
+                                <option value="NegroMate">Negro mate</option>
+                            </select>
+                        </li>
+                        <li>
+                            <label for="Fecha">Fecha:</label>
+                            <input type="date" id="Fecha" name="Fecha" />
+                        </li>
+                        <li>
+                            <label for="mail">Correo electrónico:</label>
+                            <input type="email" id="mail" name="user_mail" required />
+                        </li>
+                        <li>
+                            <label for="texto">Ideas:</label>
+                            <textarea id="texto" name="texto" aria-describedby="ideas"></textarea>
+                            <p id="ideas">
+                                Aquí metes ideas para tu idea
+                            </p>
+                        </li>
+
+
+                        <button type="submit">Enviar</button>
+
+
+
+
+                </form>
+            </section>
+
+            <section>
+                <h2>Compra</h2>
+            </section>
+
+            <section>
+                <h2>Caracteristicas Técnicas</h2>
+            </section>
+
+            <section>
+                <h2>Opinión</h2>
+            </section>
+        </article>
+    </main>
+</body>
+
+</html>
